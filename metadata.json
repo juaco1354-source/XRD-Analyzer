@@ -1,0 +1,5 @@
+{
+  "name": "DRX Analyzer ",
+  "description": "Aplicación de escritorio web para análisis de Difracción de Rayos X (DRX) en celdas solares de perovskita. Incluye procesamiento masivo, fitting cuantitativo Pseudo-Voigt e identificación de fases.",
+  "requestFramePermissions": []
+}
